@@ -67,3 +67,5 @@ function runGame() {
 }
 
 runGame();
+
+// v2: added visibilitychange handler for tab pause

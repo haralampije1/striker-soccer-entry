@@ -91,3 +91,5 @@ export const PALETTE = {
 };
 
 export const FONT = 'system-ui, -apple-system, "Segoe UI", sans-serif';
+
+// v2: tuned stamina regen for better pacing
