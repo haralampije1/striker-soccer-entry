@@ -485,7 +485,7 @@ export function createRenderer(canvas) {
   /** Draw controls hint */
   function drawControls() {
     const hints = [
-      '↑↓←→ Move',
+      'Arrow keys Move',
       'Space Pass',
       'Shift Shoot',
       'C Switch',
